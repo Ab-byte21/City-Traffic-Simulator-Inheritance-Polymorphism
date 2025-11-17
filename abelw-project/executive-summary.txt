@@ -1,0 +1,39 @@
+﻿Assignment name: Road Rage
+TCSS 305 C: Programming Practicum
+
+
+Name: Abel Welde
+UWNetID: Abelw
+
+
+Assignment Overview:
+The main goal of this assignment involved designing a car model which would exist within a city map through
+implementation of object-oriented programming principles that included interfaces and inheritance and polymorphism
+and abstract classes. The AbstractVehicle class served as the base for creating Vehicle interface
+subclasses which included truck and car and taxi and ATV and bicycle and human vehicles that performed
+distinct actions. The vehicles in the simulation move through the map while they follow traffic rules and
+either follow or disregard specific regulations and react to vehicle collisions. The assignment developed
+subclasses to support animation functionality and collision detection and user interface interactions. The
+Truck class needed unit testing to verify its correct operation.
+
+
+Technical Impression:
+(The assignment required me to develop six vehicle subclasses including Truck and bicycle and Car and ATV
+and human and Taxi which followed distinct rules for collision detection and light interaction and city navigation.
+The AbstractVehicle class served as a base for creating Vehicle interface subclasses. The assignment helped me develop
+skills in polymorphism practice and inheritance structure design and unit test implementation.
+
+Unresolved problems in my submission:
+None
+
+
+Citations and Collaborations:
+I reviewed the Oracle Java documentation to learn more about enum types, particularly how to
+implement random, left, right, and reverse in the Direction enum. I reviewed Junit's examples
+and documentation to learn its features and structure for successful unit testing.
+
+Extra credit:
+List any extra credit items completed. Be as specific as possible.
+
+Questions:
+None
